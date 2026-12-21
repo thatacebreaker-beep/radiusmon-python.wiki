@@ -1,8 +1,6 @@
-Welcome to the radiusmon-python wiki! provided by ![alt](http://thatacebreaker.com/drlogo1.png)
+Welcome to the radiusmon-python wiki!
 
-
-
-# HTML page example previews
+# HTML Gui Example Preview
 ## 1. Radius EAP-TLS Authentication Service - [Available]
 ![alt](http://thatacebreaker.com/radiusmon-python-service_available.png)
 
@@ -17,3 +15,7 @@ Welcome to the radiusmon-python wiki! provided by ![alt](http://thatacebreaker.c
 
 ## 5. Radius EAP-TLS Authentication Service - [Error]
 ![alt](http://thatacebreaker.com/radiusmon-python-service_error.png)
+
+
+***
+![alt](http://thatacebreaker.com/drlogo2.png)
