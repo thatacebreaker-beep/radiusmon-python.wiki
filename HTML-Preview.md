@@ -1,4 +1,4 @@
-Welcome to the radiusmon-python wiki! provided by ![alt](http://thatacebreaker.com/drlogo2.png)
+Welcome to the radiusmon-python wiki! provided by ![alt](http://thatacebreaker.com/drlogo1.png)
 
 
 
