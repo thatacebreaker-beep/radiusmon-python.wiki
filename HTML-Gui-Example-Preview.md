@@ -15,6 +15,3 @@ radiusmon-python wiki (HTML GUI Example Preview)!
 
 ## 5. Radius EAP-TLS Authentication Service - [Error]
 ![alt](http://thatacebreaker.com/radiusmon-python-service_error.png)
-
-
-***
