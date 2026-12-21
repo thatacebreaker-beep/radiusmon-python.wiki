@@ -1,4 +1,4 @@
-Welcome to the radiusmon-python wiki!
+radiusmon-python wiki (HTML GUI Example Preview)!
 
 # HTML Gui Example Preview
 ## 1. Radius EAP-TLS Authentication Service - [Available]
