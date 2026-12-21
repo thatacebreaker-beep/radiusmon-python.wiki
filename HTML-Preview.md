@@ -8,10 +8,10 @@ Welcome to the radiusmon-python wiki!
 ![alt](http://thatacebreaker.com/radiusmon-python-service_available_cached.png)
 
 ## 3. Radius EAP-TLS Authentication Service - [Unavailable]
-![alt](http://thatacebreaker.com/radiusmon-python-service_available.png)
+![alt](http://thatacebreaker.com/radiusmon-python-service_unavailable.png)
 
 ## 4. Radius EAP-TLS Authentication Service - [Unavailable] Cached
-![alt](http://thatacebreaker.com/radiusmon-python-service_available_cached.png)
+![alt](http://thatacebreaker.com/radiusmon-python-service_unavailable_cached.png)
 
 ## 5. Radius EAP-TLS Authentication Service - [Error]
 ![alt](http://thatacebreaker.com/radiusmon-python-service_error.png)
