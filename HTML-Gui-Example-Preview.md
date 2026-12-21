@@ -18,5 +18,3 @@ radiusmon-python wiki (HTML GUI Example Preview)!
 
 
 ***
-
-![alt](http://thatacebreaker.com/drcoc1.png)
